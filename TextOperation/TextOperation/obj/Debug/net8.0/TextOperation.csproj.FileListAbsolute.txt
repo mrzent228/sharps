@@ -1,0 +1,14 @@
+C:\Users\nazzi\source\repos\TextOperation\TextOperation\bin\Debug\net8.0\TextOperation.exe
+C:\Users\nazzi\source\repos\TextOperation\TextOperation\bin\Debug\net8.0\TextOperation.deps.json
+C:\Users\nazzi\source\repos\TextOperation\TextOperation\bin\Debug\net8.0\TextOperation.runtimeconfig.json
+C:\Users\nazzi\source\repos\TextOperation\TextOperation\bin\Debug\net8.0\TextOperation.dll
+C:\Users\nazzi\source\repos\TextOperation\TextOperation\bin\Debug\net8.0\TextOperation.pdb
+C:\Users\nazzi\source\repos\TextOperation\TextOperation\obj\Debug\net8.0\TextOperation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nazzi\source\repos\TextOperation\TextOperation\obj\Debug\net8.0\TextOperation.AssemblyInfoInputs.cache
+C:\Users\nazzi\source\repos\TextOperation\TextOperation\obj\Debug\net8.0\TextOperation.AssemblyInfo.cs
+C:\Users\nazzi\source\repos\TextOperation\TextOperation\obj\Debug\net8.0\TextOperation.csproj.CoreCompileInputs.cache
+C:\Users\nazzi\source\repos\TextOperation\TextOperation\obj\Debug\net8.0\TextOperation.dll
+C:\Users\nazzi\source\repos\TextOperation\TextOperation\obj\Debug\net8.0\refint\TextOperation.dll
+C:\Users\nazzi\source\repos\TextOperation\TextOperation\obj\Debug\net8.0\TextOperation.pdb
+C:\Users\nazzi\source\repos\TextOperation\TextOperation\obj\Debug\net8.0\TextOperation.genruntimeconfig.cache
+C:\Users\nazzi\source\repos\TextOperation\TextOperation\obj\Debug\net8.0\ref\TextOperation.dll

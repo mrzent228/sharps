@@ -1,0 +1,14 @@
+C:\Users\nazzi\source\repos\TextOperation\MessagePublisher\bin\Debug\net8.0\MessagePublisher.exe
+C:\Users\nazzi\source\repos\TextOperation\MessagePublisher\bin\Debug\net8.0\MessagePublisher.deps.json
+C:\Users\nazzi\source\repos\TextOperation\MessagePublisher\bin\Debug\net8.0\MessagePublisher.runtimeconfig.json
+C:\Users\nazzi\source\repos\TextOperation\MessagePublisher\bin\Debug\net8.0\MessagePublisher.dll
+C:\Users\nazzi\source\repos\TextOperation\MessagePublisher\bin\Debug\net8.0\MessagePublisher.pdb
+C:\Users\nazzi\source\repos\TextOperation\MessagePublisher\obj\Debug\net8.0\MessagePublisher.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nazzi\source\repos\TextOperation\MessagePublisher\obj\Debug\net8.0\MessagePublisher.AssemblyInfoInputs.cache
+C:\Users\nazzi\source\repos\TextOperation\MessagePublisher\obj\Debug\net8.0\MessagePublisher.AssemblyInfo.cs
+C:\Users\nazzi\source\repos\TextOperation\MessagePublisher\obj\Debug\net8.0\MessagePublisher.csproj.CoreCompileInputs.cache
+C:\Users\nazzi\source\repos\TextOperation\MessagePublisher\obj\Debug\net8.0\MessagePublisher.dll
+C:\Users\nazzi\source\repos\TextOperation\MessagePublisher\obj\Debug\net8.0\refint\MessagePublisher.dll
+C:\Users\nazzi\source\repos\TextOperation\MessagePublisher\obj\Debug\net8.0\MessagePublisher.pdb
+C:\Users\nazzi\source\repos\TextOperation\MessagePublisher\obj\Debug\net8.0\MessagePublisher.genruntimeconfig.cache
+C:\Users\nazzi\source\repos\TextOperation\MessagePublisher\obj\Debug\net8.0\ref\MessagePublisher.dll
